@@ -12,29 +12,114 @@ jobs:
         run: |
           apt-get update
           apt-get install -y git ca-certificates debhelper dpkg-dev apt-utils fakeroot libglib2.0-bin
-      - name: Build and publish packages
+      - name: Clone APT repository
+        run: git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" apt
+      - name: Enter APT repository
+        run: echo "APT_DIR=$GITHUB_WORKSPACE/apt" >> "$GITHUB_ENV"
+      - name: Build basalt-artwork
+        working-directory: apt
         run: |
           set -e
-          git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" apt
-          cd apt
-          for repo in \
-            basalt-artwork
-            basalt-grub-theme
-            basalt-plymouth-theme
-            basalt-branding
-            basalt-icon-theme
-            basalt-xfce-theme
-            basalt-cursor-theme
-            basalt-xfce-default-settings
-            basalt-welcome
-            calamares-settings-basalt; do
-            git clone --depth 1 "https://github.com/Basalt-Linux/${repo}.git" "src-${repo}"
-            (cd "src-${repo}" && fakeroot debian/rules binary)
-            first=$(echo ${repo} | cut -c1)
-            mkdir -p "pool/main/${first}/${repo}"
-            cp ${repo}_*.deb "pool/main/${first}/${repo}/"
-            rm -rf "src-${repo}" ${repo}_*.buildinfo ${repo}_*.changes
-          done
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-artwork.git" "src-basalt-artwork"
+          (cd "src-basalt-artwork" && fakeroot debian/rules binary)
+          first=$(echo basalt-artwork | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-artwork"
+          cp basalt-artwork_*.deb "pool/main/${first}/basalt-artwork/"
+          rm -rf "src-basalt-artwork" basalt-artwork_*.buildinfo basalt-artwork_*.changes
+      - name: Build basalt-grub-theme
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-grub-theme.git" "src-basalt-grub-theme"
+          (cd "src-basalt-grub-theme" && fakeroot debian/rules binary)
+          first=$(echo basalt-grub-theme | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-grub-theme"
+          cp basalt-grub-theme_*.deb "pool/main/${first}/basalt-grub-theme/"
+          rm -rf "src-basalt-grub-theme" basalt-grub-theme_*.buildinfo basalt-grub-theme_*.changes
+      - name: Build basalt-plymouth-theme
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-plymouth-theme.git" "src-basalt-plymouth-theme"
+          (cd "src-basalt-plymouth-theme" && fakeroot debian/rules binary)
+          first=$(echo basalt-plymouth-theme | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-plymouth-theme"
+          cp basalt-plymouth-theme_*.deb "pool/main/${first}/basalt-plymouth-theme/"
+          rm -rf "src-basalt-plymouth-theme" basalt-plymouth-theme_*.buildinfo basalt-plymouth-theme_*.changes
+      - name: Build basalt-branding
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-branding.git" "src-basalt-branding"
+          (cd "src-basalt-branding" && fakeroot debian/rules binary)
+          first=$(echo basalt-branding | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-branding"
+          cp basalt-branding_*.deb "pool/main/${first}/basalt-branding/"
+          rm -rf "src-basalt-branding" basalt-branding_*.buildinfo basalt-branding_*.changes
+      - name: Build basalt-icon-theme
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-icon-theme.git" "src-basalt-icon-theme"
+          (cd "src-basalt-icon-theme" && fakeroot debian/rules binary)
+          first=$(echo basalt-icon-theme | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-icon-theme"
+          cp basalt-icon-theme_*.deb "pool/main/${first}/basalt-icon-theme/"
+          rm -rf "src-basalt-icon-theme" basalt-icon-theme_*.buildinfo basalt-icon-theme_*.changes
+      - name: Build basalt-xfce-theme
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-xfce-theme.git" "src-basalt-xfce-theme"
+          (cd "src-basalt-xfce-theme" && fakeroot debian/rules binary)
+          first=$(echo basalt-xfce-theme | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-xfce-theme"
+          cp basalt-xfce-theme_*.deb "pool/main/${first}/basalt-xfce-theme/"
+          rm -rf "src-basalt-xfce-theme" basalt-xfce-theme_*.buildinfo basalt-xfce-theme_*.changes
+      - name: Build basalt-cursor-theme
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-cursor-theme.git" "src-basalt-cursor-theme"
+          (cd "src-basalt-cursor-theme" && fakeroot debian/rules binary)
+          first=$(echo basalt-cursor-theme | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-cursor-theme"
+          cp basalt-cursor-theme_*.deb "pool/main/${first}/basalt-cursor-theme/"
+          rm -rf "src-basalt-cursor-theme" basalt-cursor-theme_*.buildinfo basalt-cursor-theme_*.changes
+      - name: Build basalt-xfce-default-settings
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-xfce-default-settings.git" "src-basalt-xfce-default-settings"
+          (cd "src-basalt-xfce-default-settings" && fakeroot debian/rules binary)
+          first=$(echo basalt-xfce-default-settings | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-xfce-default-settings"
+          cp basalt-xfce-default-settings_*.deb "pool/main/${first}/basalt-xfce-default-settings/"
+          rm -rf "src-basalt-xfce-default-settings" basalt-xfce-default-settings_*.buildinfo basalt-xfce-default-settings_*.changes
+      - name: Build basalt-welcome
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-welcome.git" "src-basalt-welcome"
+          (cd "src-basalt-welcome" && fakeroot debian/rules binary)
+          first=$(echo basalt-welcome | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-welcome"
+          cp basalt-welcome_*.deb "pool/main/${first}/basalt-welcome/"
+          rm -rf "src-basalt-welcome" basalt-welcome_*.buildinfo basalt-welcome_*.changes
+      - name: Build calamares-settings-basalt
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/calamares-settings-basalt.git" "src-calamares-settings-basalt"
+          (cd "src-calamares-settings-basalt" && fakeroot debian/rules binary)
+          first=$(echo calamares-settings-basalt | cut -c1)
+          mkdir -p "pool/main/${first}/calamares-settings-basalt"
+          cp calamares-settings-basalt_*.deb "pool/main/${first}/calamares-settings-basalt/"
+          rm -rf "src-calamares-settings-basalt" calamares-settings-basalt_*.buildinfo calamares-settings-basalt_*.changes
+      - name: Publish packages
+        working-directory: apt
+        run: |
+          set -e
           mkdir -p dists/trixie/main/binary-amd64
           dpkg-scanpackages --multiversion pool > dists/trixie/main/binary-amd64/Packages
           gzip -9 -kf dists/trixie/main/binary-amd64/Packages
