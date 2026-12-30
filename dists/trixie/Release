@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Wed, 30 Dec 2026 20:55:04 +0000
+Description: Basalt Linux package archive
+Label: Basalt Linux
+Origin: Basalt Linux
+Suite: stable
+MD5Sum:
+ f09243c76b6bcb414754decb11015649             6507 main/binary-amd64/Packages
+ 687c2239537e740b563cb900ccefe54a             2415 main/binary-amd64/Packages.gz
+SHA1:
+ c66ad9a6087f11625bd1859e82a3b7b821cb2f93             6507 main/binary-amd64/Packages
+ 8f8acc7368dc2036c49a8312ab9f667d0fbbcb0d             2415 main/binary-amd64/Packages.gz
+SHA256:
+ 3d0774db12b7eb51a862fd653eac90dcbbd6b98901c2eaad0ea40c211b18d43f             6507 main/binary-amd64/Packages
+ 546416049730c54136743866cd1bfc4209ffc7bad19da797de23fe7055cee090             2415 main/binary-amd64/Packages.gz
+SHA512:
+ 218d6cf80c1d97cd4ec69b15442cc7b3188894b2435a1c39970ba694c35d65f077a301a4fedccff91eda44480a79715930545bfd63b5c8c6828791b2819ac5c2             6507 main/binary-amd64/Packages
+ 0cdb17e32932583274410616570c83715e5f89406e16a1eec00b281ad9903b6c01c88dea7a7869d17ecfbdf844ab42f4f9f33283e72801aa4499590feb2f386f             2415 main/binary-amd64/Packages.gz
