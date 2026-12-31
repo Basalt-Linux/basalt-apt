@@ -70,10 +70,10 @@ Architecture: all
 Maintainer: Basalt Linux
 Installed-Size: 21883
 Filename: pool/main/b/basalt-cursor-theme/basalt-cursor-theme_1.2_all.deb
-Size: 1515476
-MD5sum: 4f36a8c3fb263dc12367ae4e91dcf263
-SHA1: b9359efed5cbe4796c55bdcaa7ee14aa406cd30d
-SHA256: 472172f29052da0b3ce30062cb4a4e147aafc5398417b77d30274b44ec4de08c
+Size: 1515332
+MD5sum: a77a0b504fc7520f9b260be41ba167d9
+SHA1: 0e7f147c489153f62a3d553bf8420be9f3781e9a
+SHA256: c446252388457db90c9737edc019468694bf1671437ecb46e5873ac45e116a85
 Section: x11
 Priority: optional
 Description: Basalt cursor theme
@@ -192,10 +192,10 @@ Maintainer: Basalt Linux
 Installed-Size: 26
 Depends: python3, python3-gi, gir1.2-gtk-3.0, basalt-artwork, basalt-branding, basalt-xfce-theme, xfconf, synaptic, xfce4-terminal, xfce4-settings, xdg-utils
 Filename: pool/main/b/basalt-welcome/basalt-welcome_1.5_all.deb
-Size: 4828
-MD5sum: 3d25cb98d0a204c63066f31e6412f1ce
-SHA1: 634e974002ef7db660c5406cf4e7117a8baea031
-SHA256: e0e06461c4cb9440e1336ce70bb68ac41f15f7ebe4a6dad0e958350f230c741a
+Size: 4816
+MD5sum: 42b4d1b4ca894383556cfd6a30423c39
+SHA1: c36639f2c0f538c865c1147e6ed2b59abb794f61
+SHA256: 5ba476b7babc8377aa191532b83b68cac753446f6fdc8105e7b94f747cc54389
 Section: x11
 Priority: optional
 Description: Basalt Linux welcome app
@@ -274,6 +274,24 @@ Description: Basalt Linux Xfce default settings
  settings for the Basalt Linux Xfce Flagship Edition, installed
  into /etc/skel for new user accounts.
 
+Package: basalt-xfce-default-settings
+Version: 1.4
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 39
+Depends: basalt-artwork, basalt-branding, basalt-cursor-theme, basalt-icon-theme, basalt-xfce-theme, xfce4-panel, xfce4-whiskermenu-plugin, xfce4-clipman, xfce4-pulseaudio-plugin, xfce4-power-manager
+Filename: pool/main/b/basalt-xfce-default-settings/basalt-xfce-default-settings_1.4_all.deb
+Size: 4452
+MD5sum: dda02d15221e66d31de9ae838d484305
+SHA1: afdcf43f25a49d6d20c07099b6c7bdd73b679ed9
+SHA256: 11d80a758da9828f70ad07318fc7b12eb616c6ea6ab2f11897d81b2d66ed3382
+Section: x11
+Priority: optional
+Description: Basalt Linux Xfce default settings
+ Default panel, menu, workspaces, clipboard, theme and wallpaper
+ settings for the Basalt Linux Xfce Flagship Edition, installed
+ into /etc/skel for new user accounts.
+
 Package: basalt-xfce-theme
 Version: 1.0-2
 Architecture: all
@@ -311,10 +329,10 @@ Architecture: all
 Maintainer: Basalt Linux
 Installed-Size: 2309
 Filename: pool/main/b/basalt-xfce-theme/basalt-xfce-theme_2.1_all.deb
-Size: 142480
-MD5sum: 1e6fc46833945f65594e4e929bbf8b7b
-SHA1: d0e4497c8ec3fd835f5d3758e53969c5fb10c093
-SHA256: 8d32d65396d8c80419d8d3a86de23dd1e000bd45ae071a195ec63a57c4f4ccc6
+Size: 142464
+MD5sum: 47c73a2f2c2278efbc9cac305a99a621
+SHA1: d498d70f136a4b07023f0765f68f0e95746bdf95
+SHA256: ecc3187672d5138d728b891ff07ca53c510bc5720f4a2b86c3e1ea8def2fd4ea
 Section: xfce
 Priority: optional
 Description: Basalt Xfce theme
@@ -350,10 +368,10 @@ Depends: calamares, rsync, cryptsetup, libglib2.0-bin, keyutils, pkexec, qml-mod
 Conflicts: calamares-settings-debian
 Provides: calamares-settings
 Filename: pool/main/c/calamares-settings-basalt/calamares-settings-basalt_2.4_all.deb
-Size: 451240
-MD5sum: 6572e4cc4cf49b2de55bb55e89fe0af6
-SHA1: 1dd03904ffdeb066af4302af7d4c4b6c6db284a8
-SHA256: 763ec177fe9fcf911d135a307e33606c2e72aa63a1a5b99bb5947239bb94a692
+Size: 451248
+MD5sum: 998f3bbf7a02c78a297a2b8197195f62
+SHA1: 17ae04c917c3d95697dac54c1174aa7a004f33f4
+SHA256: fa38101aede3910b71bb20a3f3b49a6bba6fad0db9cb03334470177138b24a3a
 Section: utils
 Priority: optional
 Homepage: https://github.com/Basalt-Linux/calamares-settings-basalt
