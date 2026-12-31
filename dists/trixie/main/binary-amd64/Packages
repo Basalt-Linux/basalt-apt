@@ -119,6 +119,23 @@ Description: Basalt Linux welcome app
  First-run welcome app for the Basalt Linux Xfce Flagship Edition,
  with appearance, first steps and help pages.
 
+Package: basalt-welcome
+Version: 1.3
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 26
+Depends: python3, python3-gi, gir1.2-gtk-3.0, basalt-artwork, basalt-branding, basalt-xfce-theme, xfconf, synaptic, xfce4-terminal, xfce4-settings, xdg-utils
+Filename: pool/main/b/basalt-welcome/basalt-welcome_1.3_all.deb
+Size: 4736
+MD5sum: 65bb71753623d36b9adc5e7214c22f76
+SHA1: 2bc7ae83b7dcbccfb75597ef3405a7ff2604d203
+SHA256: 1c752f546f3885bc709887f3cdd829bba6224a8857d0c618748eea3f031554e6
+Section: x11
+Priority: optional
+Description: Basalt Linux welcome app
+ First-run welcome app for the Basalt Linux Xfce Flagship Edition,
+ with appearance, first steps and help pages.
+
 Package: basalt-xfce-default-settings
 Version: 1.0
 Architecture: all
@@ -130,6 +147,24 @@ Size: 2948
 MD5sum: 83347c468f081655922518ec700c8eeb
 SHA1: b740d73c564102baaadfcef362d6bf41d14a9eed
 SHA256: 571eac164b828d3826815803242c11a6a4cd66ef7944cef2ef4f315cf3a99b7a
+Section: x11
+Priority: optional
+Description: Basalt Linux Xfce default settings
+ Default panel, menu, workspaces, clipboard, theme and wallpaper
+ settings for the Basalt Linux Xfce Flagship Edition, installed
+ into /etc/skel for new user accounts.
+
+Package: basalt-xfce-default-settings
+Version: 1.1
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 39
+Depends: basalt-artwork, basalt-branding, basalt-cursor-theme, basalt-icon-theme, basalt-xfce-theme, xfce4-panel, xfce4-whiskermenu-plugin, xfce4-clipman, xfce4-pulseaudio-plugin, xfce4-power-manager
+Filename: pool/main/b/basalt-xfce-default-settings/basalt-xfce-default-settings_1.1_all.deb
+Size: 4332
+MD5sum: 906e612ad1f7a3f9f13ef8424285357c
+SHA1: 4000af9a5a77fd9232fad8157900975b9c3c279d
+SHA256: e877a8fd6e580fd41bb18bfa79f1a80b71a27755dab20077e53141403845c3ff
 Section: x11
 Priority: optional
 Description: Basalt Linux Xfce default settings
