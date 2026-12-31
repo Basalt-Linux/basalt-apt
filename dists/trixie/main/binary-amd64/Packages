@@ -64,6 +64,22 @@ Description: Basalt cursor theme
  The Basalt Linux cursor theme, in black, light and orange.
  Based on Bibata by Abdulkaiz Khatri (GPL-3.0).
 
+Package: basalt-cursor-theme
+Version: 1.2
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 21883
+Filename: pool/main/b/basalt-cursor-theme/basalt-cursor-theme_1.2_all.deb
+Size: 1515476
+MD5sum: 4f36a8c3fb263dc12367ae4e91dcf263
+SHA1: b9359efed5cbe4796c55bdcaa7ee14aa406cd30d
+SHA256: 472172f29052da0b3ce30062cb4a4e147aafc5398417b77d30274b44ec4de08c
+Section: x11
+Priority: optional
+Description: Basalt cursor theme
+ The Basalt Linux cursor theme, in black, light and orange.
+ Based on Bibata by Abdulkaiz Khatri (GPL-3.0).
+
 Package: basalt-grub-theme
 Version: 3.0
 Architecture: all
@@ -169,6 +185,23 @@ Description: Basalt Linux welcome app
  First-run welcome app for the Basalt Linux Xfce Flagship Edition,
  with appearance, first steps and help pages.
 
+Package: basalt-welcome
+Version: 1.5
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 26
+Depends: python3, python3-gi, gir1.2-gtk-3.0, basalt-artwork, basalt-branding, basalt-xfce-theme, xfconf, synaptic, xfce4-terminal, xfce4-settings, xdg-utils
+Filename: pool/main/b/basalt-welcome/basalt-welcome_1.5_all.deb
+Size: 4828
+MD5sum: 3d25cb98d0a204c63066f31e6412f1ce
+SHA1: 634e974002ef7db660c5406cf4e7117a8baea031
+SHA256: e0e06461c4cb9440e1336ce70bb68ac41f15f7ebe4a6dad0e958350f230c741a
+Section: x11
+Priority: optional
+Description: Basalt Linux welcome app
+ First-run welcome app for the Basalt Linux Xfce Flagship Edition,
+ with appearance, first steps and help pages.
+
 Package: basalt-xfce-default-settings
 Version: 1.0
 Architecture: all
@@ -223,6 +256,24 @@ Description: Basalt Linux Xfce default settings
  settings for the Basalt Linux Xfce Flagship Edition, installed
  into /etc/skel for new user accounts.
 
+Package: basalt-xfce-default-settings
+Version: 1.3
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 50
+Depends: basalt-artwork, basalt-branding, basalt-cursor-theme, basalt-icon-theme, basalt-xfce-theme, xfce4-panel, xfce4-whiskermenu-plugin, xfce4-clipman, xfce4-pulseaudio-plugin, xfce4-power-manager
+Filename: pool/main/b/basalt-xfce-default-settings/basalt-xfce-default-settings_1.3_all.deb
+Size: 15336
+MD5sum: 8e73939103ae0bf97522b3ffd1656fe8
+SHA1: 276e77c7248a8caac0f2dbf27de3018be1f3ab07
+SHA256: b9102d57b9edaf0e10c406cbdfa42643027fe8e6295e7c532ea991a683c9b84f
+Section: x11
+Priority: optional
+Description: Basalt Linux Xfce default settings
+ Default panel, menu, workspaces, clipboard, theme and wallpaper
+ settings for the Basalt Linux Xfce Flagship Edition, installed
+ into /etc/skel for new user accounts.
+
 Package: basalt-xfce-theme
 Version: 1.0-2
 Architecture: all
@@ -254,6 +305,21 @@ Priority: optional
 Description: Basalt Xfce theme
  The Basalt Linux Xfce theme, light and dark. Light and dark, with Basalt orange accent.
 
+Package: basalt-xfce-theme
+Version: 2.1
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 2309
+Filename: pool/main/b/basalt-xfce-theme/basalt-xfce-theme_2.1_all.deb
+Size: 142480
+MD5sum: 1e6fc46833945f65594e4e929bbf8b7b
+SHA1: d0e4497c8ec3fd835f5d3758e53969c5fb10c093
+SHA256: 8d32d65396d8c80419d8d3a86de23dd1e000bd45ae071a195ec63a57c4f4ccc6
+Section: xfce
+Priority: optional
+Description: Basalt Xfce theme
+ The Basalt Linux Xfce theme, light and dark. Light and dark, with Basalt orange accent.
+
 Package: calamares-settings-basalt
 Version: 2.3
 Architecture: all
@@ -267,6 +333,27 @@ Size: 451684
 MD5sum: 0fd11e2a36273d14daa56b702a0bf6c2
 SHA1: b81e1f423a2132f28dafe8218531fb90705aa9a7
 SHA256: d3ed645c5f7f7be7a78d9dcb1bf83c32fa1ac36d2f27fc9b23ad8bf526ec5e85
+Section: utils
+Priority: optional
+Homepage: https://github.com/Basalt-Linux/calamares-settings-basalt
+Description: Basalt Linux theme and settings for the Calamares Installer
+ Calamares is a generic installer framework for Linux distributions.
+ This package provides the Basalt Linux artwork and settings for the
+ Calamares installer, based on calamares-settings-debian.
+
+Package: calamares-settings-basalt
+Version: 2.4
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 537
+Depends: calamares, rsync, cryptsetup, libglib2.0-bin, keyutils, pkexec, qml-module-qtquick-window2, qml-module-qtquick2
+Conflicts: calamares-settings-debian
+Provides: calamares-settings
+Filename: pool/main/c/calamares-settings-basalt/calamares-settings-basalt_2.4_all.deb
+Size: 451240
+MD5sum: 6572e4cc4cf49b2de55bb55e89fe0af6
+SHA1: 1dd03904ffdeb066af4302af7d4c4b6c6db284a8
+SHA256: 763ec177fe9fcf911d135a307e33606c2e72aa63a1a5b99bb5947239bb94a692
 Section: utils
 Priority: optional
 Homepage: https://github.com/Basalt-Linux/calamares-settings-basalt
