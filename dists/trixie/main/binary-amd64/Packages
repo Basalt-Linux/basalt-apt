@@ -48,6 +48,22 @@ Description: Basalt cursor theme
  The Basalt Linux cursor theme, in black, light and orange.
  Based on Bibata by Abdulkaiz Khatri (GPL-3.0).
 
+Package: basalt-cursor-theme
+Version: 1.1
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 55151
+Filename: pool/main/b/basalt-cursor-theme/basalt-cursor-theme_1.1_all.deb
+Size: 3630736
+MD5sum: 3ed371252244ff26229788c56983e1e7
+SHA1: e3140976c47c0a8dc553d8258fc2507f0f7562f7
+SHA256: e5553d3250f1a72245bbea50c6ca303a070e1f24449b80ce44d83c87d48045e1
+Section: x11
+Priority: optional
+Description: Basalt cursor theme
+ The Basalt Linux cursor theme, in black, light and orange.
+ Based on Bibata by Abdulkaiz Khatri (GPL-3.0).
+
 Package: basalt-grub-theme
 Version: 3.0
 Architecture: all
@@ -136,6 +152,23 @@ Description: Basalt Linux welcome app
  First-run welcome app for the Basalt Linux Xfce Flagship Edition,
  with appearance, first steps and help pages.
 
+Package: basalt-welcome
+Version: 1.4
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 26
+Depends: python3, python3-gi, gir1.2-gtk-3.0, basalt-artwork, basalt-branding, basalt-xfce-theme, xfconf, synaptic, xfce4-terminal, xfce4-settings, xdg-utils
+Filename: pool/main/b/basalt-welcome/basalt-welcome_1.4_all.deb
+Size: 4824
+MD5sum: d7fb97540c6349ca891a1f1a4c9a3b38
+SHA1: 2131758fb409c76e3f36817211750cb732d447aa
+SHA256: 701e1dbaf5e296cb818b7ace5ba3733107fcb80ac299a4a58dbffe7ec6324e81
+Section: x11
+Priority: optional
+Description: Basalt Linux welcome app
+ First-run welcome app for the Basalt Linux Xfce Flagship Edition,
+ with appearance, first steps and help pages.
+
 Package: basalt-xfce-default-settings
 Version: 1.0
 Architecture: all
@@ -172,6 +205,24 @@ Description: Basalt Linux Xfce default settings
  settings for the Basalt Linux Xfce Flagship Edition, installed
  into /etc/skel for new user accounts.
 
+Package: basalt-xfce-default-settings
+Version: 1.2
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 39
+Depends: basalt-artwork, basalt-branding, basalt-cursor-theme, basalt-icon-theme, basalt-xfce-theme, xfce4-panel, xfce4-whiskermenu-plugin, xfce4-clipman, xfce4-pulseaudio-plugin, xfce4-power-manager
+Filename: pool/main/b/basalt-xfce-default-settings/basalt-xfce-default-settings_1.2_all.deb
+Size: 4356
+MD5sum: f3a188f739290ee4e4bff856fe599096
+SHA1: ee271b49c5d78cf4a7dc90553ad3553fce786c49
+SHA256: d26c09e74a86abb71174162024a62225e03a9d53c0b8d5679ef8bc90f86dbada
+Section: x11
+Priority: optional
+Description: Basalt Linux Xfce default settings
+ Default panel, menu, workspaces, clipboard, theme and wallpaper
+ settings for the Basalt Linux Xfce Flagship Edition, installed
+ into /etc/skel for new user accounts.
+
 Package: basalt-xfce-theme
 Version: 1.0-2
 Architecture: all
@@ -187,6 +238,21 @@ Priority: optional
 Description: Basalt Xfce theme
  The Basalt Linux Xfce theme, light and dark. Based on the
  Matcha theme by vinceliuice (GPL-3.0).
+
+Package: basalt-xfce-theme
+Version: 2.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 2309
+Filename: pool/main/b/basalt-xfce-theme/basalt-xfce-theme_2.0_all.deb
+Size: 142384
+MD5sum: cb9760e67d7efd06c227069637811fc6
+SHA1: 167e6eca2adca2b18ffc0ebea4b6c0c3033e1e53
+SHA256: e500c3e710278709a68314cc4ed0a1375d39e69a81ec08e5f6f229e69d68890a
+Section: xfce
+Priority: optional
+Description: Basalt Xfce theme
+ The Basalt Linux Xfce theme, light and dark. Light and dark, with Basalt orange accent.
 
 Package: calamares-settings-basalt
 Version: 2.3
