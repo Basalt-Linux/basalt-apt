@@ -116,6 +116,26 @@ jobs:
           mkdir -p "pool/main/${first}/calamares-settings-basalt"
           cp calamares-settings-basalt_*.deb "pool/main/${first}/calamares-settings-basalt/"
           rm -rf "src-calamares-settings-basalt" calamares-settings-basalt_*.buildinfo calamares-settings-basalt_*.changes
+      - name: Build basalt-update
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-update.git" "src-basalt-update"
+          (cd "src-basalt-update" && fakeroot debian/rules binary)
+          first=$(echo basalt-update | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-update"
+          cp basalt-update_*.deb "pool/main/${first}/basalt-update/"
+          rm -rf "src-basalt-update" basalt-update_*.buildinfo basalt-update_*.changes
+      - name: Build basalt-driver-check
+        working-directory: apt
+        run: |
+          set -e
+          git clone --depth 1 "https://github.com/Basalt-Linux/basalt-driver-check.git" "src-basalt-driver-check"
+          (cd "src-basalt-driver-check" && fakeroot debian/rules binary)
+          first=$(echo basalt-driver-check | cut -c1)
+          mkdir -p "pool/main/${first}/basalt-driver-check"
+          cp basalt-driver-check_*.deb "pool/main/${first}/basalt-driver-check/"
+          rm -rf "src-basalt-driver-check" basalt-driver-check_*.buildinfo basalt-driver-check_*.changes
       - name: Publish packages
         working-directory: apt
         run: |
