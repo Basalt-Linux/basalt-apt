@@ -254,6 +254,23 @@ Description: Basalt Linux welcome app
  First-run welcome app for the Basalt Linux Xfce Flagship Edition,
  with appearance, first steps and help pages.
 
+Package: basalt-welcome
+Version: 1.7
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 28
+Depends: python3, python3-gi, gir1.2-gtk-3.0, basalt-artwork, basalt-branding, basalt-xfce-theme, xfconf, synaptic, xfce4-terminal, xfce4-settings, xdg-utils
+Filename: pool/main/b/basalt-welcome/basalt-welcome_1.7_all.deb
+Size: 5180
+MD5sum: 65b7ff4f9a1966046deab38d3f0b9e11
+SHA1: 7e2ea890aa2daa571bff998fa1a45c80bc35775c
+SHA256: 849d2f669fcd99b62bd31e6b116c4d5daed2d20aec8a45a18b92177c4bbbaff3
+Section: x11
+Priority: optional
+Description: Basalt Linux welcome app
+ First-run welcome app for the Basalt Linux Xfce Flagship Edition,
+ with appearance, first steps and help pages.
+
 Package: basalt-xfce-default-settings
 Version: 1.0
 Architecture: all
@@ -355,6 +372,24 @@ Size: 4988
 MD5sum: 873894eb4226e0da1b9349359c8e9aee
 SHA1: 0ded5661be7f3bf9503b579ccf9118a5ad8dc403
 SHA256: 210e3ee62e000e595ec03331040e5e3762834ca59c3131cc61095b2c1d84affd
+Section: x11
+Priority: optional
+Description: Basalt Linux Xfce default settings
+ Default panel, menu, workspaces, clipboard, theme and wallpaper
+ settings for the Basalt Linux Xfce Flagship Edition, installed
+ into /etc/skel for new user accounts.
+
+Package: basalt-xfce-default-settings
+Version: 1.7
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 51
+Depends: basalt-artwork, basalt-branding, basalt-cursor-theme, basalt-icon-theme, basalt-xfce-theme, xfce4-panel, xfce4-whiskermenu-plugin, xfce4-clipman, xfce4-pulseaudio-plugin, xfce4-power-manager, network-manager-gnome, blueman, gufw, yad
+Filename: pool/main/b/basalt-xfce-default-settings/basalt-xfce-default-settings_1.7_all.deb
+Size: 5308
+MD5sum: 41e3d2ffbb96e3e8830cb6e729593e15
+SHA1: ea9e5ff048917be6dc5ffc121773281949aadbf5
+SHA256: 5e477e4298902478f799d2dce1853f62765b44ae133a8060b821abb4c50de448
 Section: x11
 Priority: optional
 Description: Basalt Linux Xfce default settings
