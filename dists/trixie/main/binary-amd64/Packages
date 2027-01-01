@@ -386,10 +386,10 @@ Maintainer: Basalt Linux
 Installed-Size: 51
 Depends: basalt-artwork, basalt-branding, basalt-cursor-theme, basalt-icon-theme, basalt-xfce-theme, xfce4-panel, xfce4-whiskermenu-plugin, xfce4-clipman, xfce4-pulseaudio-plugin, xfce4-power-manager, network-manager-gnome, blueman, gufw, yad
 Filename: pool/main/b/basalt-xfce-default-settings/basalt-xfce-default-settings_1.7_all.deb
-Size: 5308
-MD5sum: 41e3d2ffbb96e3e8830cb6e729593e15
-SHA1: ea9e5ff048917be6dc5ffc121773281949aadbf5
-SHA256: 5e477e4298902478f799d2dce1853f62765b44ae133a8060b821abb4c50de448
+Size: 5304
+MD5sum: e8980ee48d022aeb9d4b21afbb56296f
+SHA1: c9a462fd74edeff9a2e9468e4763b45f9d4cbe8a
+SHA256: fba7c90d0ee9d34945ef0aaf1da2c9ce84243a2d71ec4507a3c8eee1c62d4600
 Section: x11
 Priority: optional
 Description: Basalt Linux Xfce default settings
