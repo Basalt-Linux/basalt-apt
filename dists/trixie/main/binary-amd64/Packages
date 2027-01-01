@@ -501,3 +501,24 @@ Description: Basalt Linux theme and settings for the Calamares Installer
  This package provides the Basalt Linux artwork and settings for the
  Calamares installer, based on calamares-settings-debian.
 
+Package: calamares-settings-basalt
+Version: 2.5
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 541
+Depends: calamares, rsync, cryptsetup, libglib2.0-bin, keyutils, pkexec, qml-module-qtquick-window2, qml-module-qtquick2
+Conflicts: calamares-settings-debian
+Provides: calamares-settings
+Filename: pool/main/c/calamares-settings-basalt/calamares-settings-basalt_2.5_all.deb
+Size: 452160
+MD5sum: dfcf58475f702cfbda1fa90a4a718579
+SHA1: 689fda36fb3cbade917d74ab0d4dc7ad89f807e3
+SHA256: dbb4731e6ce971ec6bbc1383fdf78cc1fa04fc9ee767ab21ccacede8fd5536f0
+Section: utils
+Priority: optional
+Homepage: https://github.com/Basalt-Linux/calamares-settings-basalt
+Description: Basalt Linux theme and settings for the Calamares Installer
+ Calamares is a generic installer framework for Linux distributions.
+ This package provides the Basalt Linux artwork and settings for the
+ Calamares installer, based on calamares-settings-debian.
+
