@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Fri, 01 Jan 2027 20:00:07 +0000
+Date: Fri, 01 Jan 2027 20:11:05 +0000
 Description: Basalt Linux package archive
 Label: Basalt Linux
 Origin: Basalt Linux
 Suite: stable
 MD5Sum:
- ec822e46e258ae8b86f00c0414c21bd2             1500 Release
- 2a92935b800f9c2dd59bd30aa827314d            22082 main/binary-amd64/Packages
- 5ee2c6ec38f2a9da8490fda806030453             5242 main/binary-amd64/Packages.gz
+ 87d02bc76d1a28051a824f6f8a3991c3             1500 Release
+ fa7c174860d7564b1c4fe324eae422b6            23552 main/binary-amd64/Packages
+ 7c908ab61144e5e270caeef0a0f63383             5471 main/binary-amd64/Packages.gz
 SHA1:
- f344477b8c0c76fdebf09b554c5274f27701819e             1500 Release
- bc4f61f8ea5d887f069b0f1fcd13cf1f8418093b            22082 main/binary-amd64/Packages
- 766c58d7beb00064d4c46dc53549ce6243e4fbb2             5242 main/binary-amd64/Packages.gz
+ 7b6ff2469e804eb9b8b42868fd2334fd4bfa4b9f             1500 Release
+ b7e7f0ec3db0b14a49c47352d06b25c4dd9fe9f3            23552 main/binary-amd64/Packages
+ 38dcddd80fb8d56e51de2a8500d3cc475c92dd36             5471 main/binary-amd64/Packages.gz
 SHA256:
- 261c651278011cd6467957ff58d39f35d8aa81115fe4ec2228922f8576bc878b             1500 Release
- 65bf8462a6fcdd023d88ea6157cb990625a1db416c4a0e307ee210d86ab03dee            22082 main/binary-amd64/Packages
- 48d8f1fb1f2041a447bad66cba98353eb977c68492618a369022f6d1e5592716             5242 main/binary-amd64/Packages.gz
+ eaddf18ab51d1cc073d6cf7d14b82b845fbcd686981970a73ec833cb5393ef75             1500 Release
+ 7a037f571755afbab95ecf193da451cc859f4a62f7cbe0c06a3a402bd6d6edfe            23552 main/binary-amd64/Packages
+ 31e79c84c943af6756b8d0cb77ca1c817c3aff314849dc7cadd0c242451d3c82             5471 main/binary-amd64/Packages.gz
 SHA512:
- 25748e077fa8c29ee046220dc85e95401442590a71bd70c82cd7b0df257f066746ead027f37634e5c85a89ee8ec5ba2339d2f15635071b54e6b91d51af802694             1500 Release
- 446d572371814f3c81d732362109f34a62d6ac2cc8f81dcc9b302b876da25117cdde5c6051279956da3dbcd7864197582074208236dd3f6d3a75774ed57f1c2a            22082 main/binary-amd64/Packages
- 86e255a336889423924dccebc10f71816d03ebef16c1b7e12660dd8f0fe6e3be36d301be4ac55548073ab32a819e156f122d1a07d3062e7ae20c57a034b6377d             5242 main/binary-amd64/Packages.gz
+ d0b76acb591d72f552845ea0bb700439ce29c887caf5aa1e62e48efcac0c407d8d15b091144d21ada4fa6af0a97e44f803afccca11c8fdf42844c86c1f9e85f4             1500 Release
+ f4f48bd8f997613b3e71caa0a0bc9712dc414c11e0096c67daf699b3a23be730a99927c05d2f2ee06347de24999f29b0616990f38e3d2269700e8257b1d0c2bf            23552 main/binary-amd64/Packages
+ d34de28c86c09393ecce88e9ba6c44da3da06d8106499cf9e519bffa130c64b1ecc07b9c212f02551839131a0d17d532f5c59ae69f11bade45411b6e5914fe9e             5471 main/binary-amd64/Packages.gz

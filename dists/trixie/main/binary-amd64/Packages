@@ -116,6 +116,26 @@ Description: Basalt Linux driver check
  marks the devices that need a driver, and installs the selected
  driver packages.
 
+Package: basalt-driver-check
+Version: 1.1
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 242
+Depends: dconf-gsettings-backend | gsettings-backend, python3, python3-gi, gir1.2-gtk-3.0, apt, polkitd, pkexec, pciutils, usbutils
+Recommends: libnotify-bin
+Filename: pool/main/b/basalt-driver-check/basalt-driver-check_1.1_all.deb
+Size: 100228
+MD5sum: 8958a49fd3668aace29d144ecf9d4783
+SHA1: 45b6e3003ab8bc7d45be763e6057ea96354c1b16
+SHA256: 19ed5cb529f585902bf6c25ea42a8372b5559bcacd4bf72ce9d5251b2f2bec11
+Section: x11
+Priority: optional
+Description: Basalt Linux driver check
+ Driver check for the Basalt Linux Xfce Flagship Edition.
+ Shows Wi-Fi, ethernet, graphics, Bluetooth and printer hardware,
+ marks the devices that need a driver, and installs the selected
+ driver packages.
+
 Package: basalt-grub-theme
 Version: 3.0
 Architecture: all
@@ -200,6 +220,24 @@ Size: 71712
 MD5sum: 73ddcc58ab855e0a448634abbbdefc22
 SHA1: f2e10ffd03a967f9ce30e647547eb5eb3d36aa01
 SHA256: b10f6f3c699dce73559d6cc395106ed4d2ae09c4cb53c2a24a53e0eec5c9907e
+Section: x11
+Priority: optional
+Description: Basalt Linux update manager
+ Update manager for the Basalt Linux Xfce Flagship Edition.
+ Shows available updates with type, name, new version and size,
+ and installs the selected updates.
+
+Package: basalt-update
+Version: 1.5
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 219
+Depends: dconf-gsettings-backend | gsettings-backend, python3, python3-gi, gir1.2-gtk-3.0, apt, polkitd, pkexec
+Filename: pool/main/b/basalt-update/basalt-update_1.5_all.deb
+Size: 71740
+MD5sum: 45b4f2bd39b290f8b7b0f25ddd1e3220
+SHA1: 3edd493ce95235a7b83a2d5e646a0f7370ec0f02
+SHA256: 05a6c436684b1da6931ca0f1834c0862023310a8212415ea682f73d3256b3800
 Section: x11
 Priority: optional
 Description: Basalt Linux update manager
