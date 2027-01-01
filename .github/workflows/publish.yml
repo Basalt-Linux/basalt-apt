@@ -11,7 +11,7 @@ jobs:
       - name: Install build tools
         run: |
           apt-get update
-          apt-get install -y git ca-certificates debhelper dpkg-dev apt-utils fakeroot libglib2.0-bin
+          apt-get install -y git ca-certificates debhelper dpkg-dev apt-utils fakeroot libglib2.0-bin make python3 python3-gi gir1.2-gtk-3.0
       - name: Clone APT repository
         run: git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" apt
       - name: Enter APT repository
