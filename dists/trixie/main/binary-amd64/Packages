@@ -96,6 +96,26 @@ Description: Basalt cursor theme
  The Basalt Linux cursor theme in Basalt orange and dark.
  Based on Oreo Cursors by Varlesh (GPL-2.0-or-later).
 
+Package: basalt-driver-check
+Version: 1.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 242
+Depends: dconf-gsettings-backend | gsettings-backend, python3, python3-gi, gir1.2-gtk-3.0, apt, policykit-1, pciutils, usbutils
+Recommends: libnotify-bin
+Filename: pool/main/b/basalt-driver-check/basalt-driver-check_1.0_all.deb
+Size: 100200
+MD5sum: 5fb64d09d9aee2d498779a2749b2a055
+SHA1: 400df76e87f598aa40e754762dd9813a3a7f6786
+SHA256: aa146907072fe216bc1c5f45d99a4c972a5936d2fc8177883d53e57134e53d73
+Section: x11
+Priority: optional
+Description: Basalt Linux driver check
+ Driver check for the Basalt Linux Xfce Flagship Edition.
+ Shows Wi-Fi, ethernet, graphics, Bluetooth and printer hardware,
+ marks the devices that need a driver, and installs the selected
+ driver packages.
+
 Package: basalt-grub-theme
 Version: 3.0
 Architecture: all
@@ -168,6 +188,24 @@ Description: Basalt Linux Plymouth boot theme
  Dark grey boot splash with the glowing Basalt logo,
  installed to /usr/share/plymouth/themes/basalt and selected
  as the default Plymouth theme on install.
+
+Package: basalt-update
+Version: 1.4
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 219
+Depends: dconf-gsettings-backend | gsettings-backend, python3, python3-gi, gir1.2-gtk-3.0, apt, policykit-1
+Filename: pool/main/b/basalt-update/basalt-update_1.4_all.deb
+Size: 71712
+MD5sum: 73ddcc58ab855e0a448634abbbdefc22
+SHA1: f2e10ffd03a967f9ce30e647547eb5eb3d36aa01
+SHA256: b10f6f3c699dce73559d6cc395106ed4d2ae09c4cb53c2a24a53e0eec5c9907e
+Section: x11
+Priority: optional
+Description: Basalt Linux update manager
+ Update manager for the Basalt Linux Xfce Flagship Edition.
+ Shows available updates with type, name, new version and size,
+ and installs the selected updates.
 
 Package: basalt-welcome
 Version: 1.2
