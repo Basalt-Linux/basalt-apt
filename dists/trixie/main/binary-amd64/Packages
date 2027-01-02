@@ -136,6 +136,26 @@ Description: Basalt Linux driver check
  marks the devices that need a driver, and installs the selected
  driver packages.
 
+Package: basalt-driver-check
+Version: 1.2
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 255
+Depends: dconf-gsettings-backend | gsettings-backend, python3, python3-gi, gir1.2-gtk-3.0, apt, polkitd, pkexec, pciutils, usbutils
+Recommends: libnotify-bin
+Filename: pool/main/b/basalt-driver-check/basalt-driver-check_1.2_all.deb
+Size: 103292
+MD5sum: 397a5bbd0c7d6b11705dc57209ebb113
+SHA1: 4f1c99c6730ffbfd10664c19b9c3b9306aee23ee
+SHA256: 38c63cb0b2d909d2cf06286ed21711f8e1a8bc987157efcfb349f5dd7a51d7b2
+Section: x11
+Priority: optional
+Description: Basalt Linux driver check
+ Driver check for the Basalt Linux Xfce Flagship Edition.
+ Shows Wi-Fi, ethernet, graphics, Bluetooth and printer hardware,
+ marks the devices that need a driver, and installs the selected
+ driver packages.
+
 Package: basalt-grub-theme
 Version: 3.0
 Architecture: all
@@ -209,6 +229,28 @@ Description: Basalt Linux Plymouth boot theme
  installed to /usr/share/plymouth/themes/basalt and selected
  as the default Plymouth theme on install.
 
+Package: basalt-tweak
+Version: 1.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 372
+Depends: python3, python3-gi, gir1.2-gtk-3.0, xfconf, polkitd, pkexec
+Recommends: lightdm, lightdm-gtk-greeter
+Filename: pool/main/b/basalt-tweak/basalt-tweak_1.0_all.deb
+Size: 125920
+MD5sum: 2ce1c7b710b3476df1ca4b4c8a8b2df9
+SHA1: a36e22ca6e6ff2016bee226842b02f4cc85e3773
+SHA256: 2dcee725be690d25fa30f9d1c2898e349576fcbc6b994d24a40cf01aa164331f
+Section: x11
+Priority: optional
+Homepage: https://basaltlinux.gitlab.io
+Description: Basalt Linux tweak tool
+ Appearance, panel, desktop and system settings for the Basalt
+ Linux Xfce Flagship Edition in one window: Light and Dark theme,
+ cursor, desktop and login screen wallpapers, panel placement,
+ size and transparency with backup and restore, desktop icons,
+ autostart applications and default apps. Settings apply at once.
+
 Package: basalt-update
 Version: 1.4
 Architecture: all
@@ -238,6 +280,24 @@ Size: 71740
 MD5sum: 45b4f2bd39b290f8b7b0f25ddd1e3220
 SHA1: 3edd493ce95235a7b83a2d5e646a0f7370ec0f02
 SHA256: 05a6c436684b1da6931ca0f1834c0862023310a8212415ea682f73d3256b3800
+Section: x11
+Priority: optional
+Description: Basalt Linux update manager
+ Update manager for the Basalt Linux Xfce Flagship Edition.
+ Shows available updates with type, name, new version and size,
+ and installs the selected updates.
+
+Package: basalt-update
+Version: 1.6
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 231
+Depends: dconf-gsettings-backend | gsettings-backend, python3, python3-gi, gir1.2-gtk-3.0, apt, polkitd, pkexec
+Filename: pool/main/b/basalt-update/basalt-update_1.6_all.deb
+Size: 74648
+MD5sum: 232a789a3ad80aa1b7ff40846eb5b45a
+SHA1: 27e38a338af90b7ec28a616a2ccc3242897bbd4f
+SHA256: bcd051944c8f4417a2c26268f034bb905f3c0889976d5e32a050771dd7c1f109
 Section: x11
 Priority: optional
 Description: Basalt Linux update manager
@@ -341,6 +401,23 @@ Size: 5180
 MD5sum: 65b7ff4f9a1966046deab38d3f0b9e11
 SHA1: 7e2ea890aa2daa571bff998fa1a45c80bc35775c
 SHA256: 849d2f669fcd99b62bd31e6b116c4d5daed2d20aec8a45a18b92177c4bbbaff3
+Section: x11
+Priority: optional
+Description: Basalt Linux welcome app
+ First-run welcome app for the Basalt Linux Xfce Flagship Edition,
+ with appearance, first steps and help pages.
+
+Package: basalt-welcome
+Version: 1.8
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 109
+Depends: python3, python3-gi, gir1.2-gtk-3.0, basalt-artwork, basalt-branding, basalt-xfce-theme, xfconf, synaptic, xfce4-terminal, xfce4-settings, xdg-utils
+Filename: pool/main/b/basalt-welcome/basalt-welcome_1.8_all.deb
+Size: 61512
+MD5sum: 9e2d3e3448fea8d7eb773ac86f61a27d
+SHA1: 1ac12dbac4865feeb769ace1d5a95a41f3743cd0
+SHA256: d299e7ae895e09ccc6a0f8f8f363cf11e9666de628328628ff7fc68562130f22
 Section: x11
 Priority: optional
 Description: Basalt Linux welcome app
@@ -473,6 +550,24 @@ Description: Basalt Linux Xfce default settings
  settings for the Basalt Linux Xfce Flagship Edition, installed
  into /etc/skel for new user accounts.
 
+Package: basalt-xfce-default-settings
+Version: 1.8
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 51
+Depends: basalt-artwork, basalt-branding, basalt-cursor-theme, basalt-icon-theme, basalt-xfce-theme, xfce4-panel, xfce4-whiskermenu-plugin, xfce4-clipman, xfce4-pulseaudio-plugin, xfce4-power-manager, network-manager-gnome, blueman, gufw, yad
+Filename: pool/main/b/basalt-xfce-default-settings/basalt-xfce-default-settings_1.8_all.deb
+Size: 5324
+MD5sum: 61859f2dd5b37c58254975c7de2d55aa
+SHA1: a5cd883038dbb9bff78a4a21515384cdda6ebb55
+SHA256: c8470401d2433e1d6955f026cee6a422f69dca197c1c072ae60156f1055b2013
+Section: x11
+Priority: optional
+Description: Basalt Linux Xfce default settings
+ Default panel, menu, workspaces, clipboard, theme and wallpaper
+ settings for the Basalt Linux Xfce Flagship Edition, installed
+ into /etc/skel for new user accounts.
+
 Package: basalt-xfce-theme
 Version: 1.0-2
 Architecture: all
@@ -590,6 +685,27 @@ Size: 452160
 MD5sum: dfcf58475f702cfbda1fa90a4a718579
 SHA1: 689fda36fb3cbade917d74ab0d4dc7ad89f807e3
 SHA256: dbb4731e6ce971ec6bbc1383fdf78cc1fa04fc9ee767ab21ccacede8fd5536f0
+Section: utils
+Priority: optional
+Homepage: https://github.com/Basalt-Linux/calamares-settings-basalt
+Description: Basalt Linux theme and settings for the Calamares Installer
+ Calamares is a generic installer framework for Linux distributions.
+ This package provides the Basalt Linux artwork and settings for the
+ Calamares installer, based on calamares-settings-debian.
+
+Package: calamares-settings-basalt
+Version: 2.7
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 497
+Depends: calamares, rsync, cryptsetup, libglib2.0-bin, keyutils, pkexec, qml-module-qtquick-window2, qml-module-qtquick2
+Conflicts: calamares-settings-debian
+Provides: calamares-settings
+Filename: pool/main/c/calamares-settings-basalt/calamares-settings-basalt_2.7_all.deb
+Size: 403876
+MD5sum: 6648cfc78413473fbaedabca14c29d6b
+SHA1: 3b99855637f86f7982e62ff704abcdfea541ec50
+SHA256: 9398fff0d90c3a70c7c16f6b0b5a6b768f2a2ed043833e62734832fdd0640ffe
 Section: utils
 Priority: optional
 Homepage: https://github.com/Basalt-Linux/calamares-settings-basalt
